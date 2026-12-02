@@ -1,0 +1,114 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - text: View the
+    - link "Documentation" [ref=f3e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=f3e5]:
+    - generic [ref=f3e7]:
+      - generic [ref=f3e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=f3e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=f3e10] [cursor=pointer]
+    - navigation [ref=f3e11]:
+      - generic [ref=f3e12]:
+        - link "Practice Software Testing - Toolshop" [ref=f3e13] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f3e32]:
+          - menubar "Main menu" [ref=f3e33]:
+            - menuitem [ref=f3e34]:
+              - link "Home" [ref=f3e35] [cursor=pointer]:
+                - /url: /
+            - menuitem [ref=f3e36]:
+              - button "Categories" [ref=f3e37] [cursor=pointer]
+            - menuitem [ref=f3e38]:
+              - link "Contact" [ref=f3e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem [ref=f3e40]:
+              - link "Sign in" [ref=f3e41] [cursor=pointer]:
+                - /url: /auth/login
+            - menuitem [ref=f3e42]:
+              - link "cart" [active] [ref=f3e43] [cursor=pointer]:
+                - /url: /checkout
+                - generic [ref=f3e47]: "1"
+          - button "Select language" [ref=f3e49] [cursor=pointer]: EN
+  - generic [ref=f3e458]:
+    - list [ref=f3e460]:
+      - listitem:
+        - generic:
+          - generic: Cart
+          - generic: "1"
+      - listitem:
+        - generic:
+          - generic: Sign in
+          - generic: "2"
+      - listitem:
+        - generic:
+          - generic: Billing Address
+          - generic: "3"
+      - listitem:
+        - generic:
+          - generic: Payment
+          - generic: "4"
+    - generic [ref=f3e464]:
+      - table [ref=f3e465]:
+        - rowgroup [ref=f3e466]:
+          - row [ref=f3e467]:
+            - columnheader "Item" [ref=f3e468]
+            - columnheader "Quantity" [ref=f3e469]
+            - columnheader "Price" [ref=f3e470]
+            - columnheader "Total" [ref=f3e471]
+            - columnheader [ref=f3e472]
+        - rowgroup [ref=f3e473]:
+          - row [ref=f3e474]:
+            - cell "Pliers" [ref=f3e475]
+            - cell [ref=f3e477]:
+              - spinbutton "Quantity for Pliers" [ref=f3e479]: "1"
+            - cell "$12.01" [ref=f3e480]
+            - cell "$12.01" [ref=f3e481]
+            - cell [ref=f3e482]:
+              - generic [ref=f3e483] [cursor=pointer]
+        - rowgroup [ref=f3e487]:
+          - row [ref=f3e488]:
+            - cell [ref=f3e489]
+            - cell [ref=f3e490]
+            - cell [ref=f3e491]:
+              - strong [ref=f3e492]: Total
+            - cell "$12.01" [ref=f3e493]
+            - cell [ref=f3e494]
+      - generic [ref=f3e495]:
+        - button "Continue Shopping" [ref=f3e496] [cursor=pointer]
+        - button "Proceed to checkout" [ref=f3e497] [cursor=pointer]
+  - contentinfo [ref=f3e171]:
+    - generic [ref=f3e173]:
+      - generic [ref=f3e174]: Learn & Explore
+      - generic [ref=f3e175]:
+        - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=f3e177] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io
+          - generic [ref=f3e180]:
+            - generic [ref=f3e181]: Learn Test Automation
+            - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+        - link "API Spector Open-source API testing, mocking and contract testing" [ref=f3e183] [cursor=pointer]:
+          - /url: https://api-spector.dev
+          - generic [ref=f3e186]:
+            - generic [ref=f3e187]: API Spector
+            - text: Open-source API testing, mocking and contract testing
+        - link "GitHub Source code, issues and contributions" [ref=f3e189] [cursor=pointer]:
+          - /url: https://github.com/testsmith-io/practice-software-testing
+          - generic [ref=f3e192]:
+            - generic [ref=f3e193]: GitHub
+            - text: Source code, issues and contributions
+    - generic [ref=f3e194]:
+      - generic [ref=f3e195]:
+        - text: This is a DEMO application, used for software testing training purpose. |
+        - link "Privacy Policy" [ref=f3e196] [cursor=pointer]:
+          - /url: /privacy
+        - text: "| Banner photo by"
+        - link "Barn Images" [ref=f3e197] [cursor=pointer]:
+          - /url: https://unsplash.com/@barnimages
+        - text: "on"
+        - link "Unsplash" [ref=f3e198] [cursor=pointer]:
+          - /url: https://unsplash.com/photos/t5YUoHW6zRo
+        - text: .
+      - generic [ref=f3e199]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+  - button "Open chat" [ref=f3e201] [cursor=pointer]
+  - button "Show live shop activity" [ref=f3e205] [cursor=pointer]
