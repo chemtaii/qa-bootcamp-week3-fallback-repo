@@ -1,0 +1,158 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - text: View the
+      - link "Documentation" [ref=f3e4] [cursor=pointer]:
+        - /url: https://testsmith-io.github.io/practice-software-testing/#/
+      - text: for this application.
+    - generic [ref=f3e5]:
+      - generic [ref=f3e7]:
+        - generic [ref=f3e8]: Practice Black Box Testing & Bug Hunting
+        - button "Testing Guide" [ref=f3e9] [cursor=pointer]
+        - button "🐛 Bug Hunting" [ref=f3e10] [cursor=pointer]
+      - navigation [ref=f3e11]:
+        - generic [ref=f3e12]:
+          - link "Practice Software Testing - Toolshop" [ref=f3e13] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f3e32]:
+            - menubar "Main menu" [ref=f3e33]:
+              - menuitem [ref=f3e34]:
+                - link "Home" [ref=f3e35] [cursor=pointer]:
+                  - /url: /
+              - menuitem [ref=f3e36]:
+                - button "Categories" [ref=f3e37] [cursor=pointer]
+              - menuitem [ref=f3e38]:
+                - link "Contact" [ref=f3e39] [cursor=pointer]:
+                  - /url: /contact
+              - menuitem [ref=f3e40]:
+                - link "Sign in" [ref=f3e41] [cursor=pointer]:
+                  - /url: /auth/login
+              - menuitem [ref=f3e551]:
+                - link "cart" [ref=f3e552] [cursor=pointer]:
+                  - /url: /checkout
+                  - generic [ref=f3e556]: "1"
+            - button "Select language" [ref=f3e43] [cursor=pointer]: EN
+    - generic [ref=f3e452]:
+      - generic [ref=f3e453]:
+        - figure "Photo by Michael Dziedzic on Unsplash." [ref=f3e455]:
+          - img "Bolt Cutters" [ref=f3e457]
+          - generic [ref=f3e458]:
+            - text: Photo by
+            - link "Michael Dziedzic" [ref=f3e459] [cursor=pointer]:
+              - /url: https://unsplash.com/@lazycreekimages
+            - text: "on"
+            - link "Unsplash" [ref=f3e460] [cursor=pointer]:
+              - /url: https://unsplash.com/photos/pM9pkc9J918
+            - text: .
+        - generic [ref=f3e461]:
+          - heading "Bolt Cutters" [level=1] [ref=f3e462]
+          - paragraph [ref=f3e463]:
+            - generic "category" [ref=f3e464]: Pliers
+            - generic "brand" [ref=f3e465]: MightyCraft Hardware
+          - generic [ref=f3e466]: $48.41
+          - generic "A = most environmentally friendly, E = higher environmental impact" [ref=f3e468]:
+            - text: "CO₂:"
+            - generic [ref=f3e469]: A
+            - generic [ref=f3e470]: B
+            - generic [ref=f3e471]: C
+            - generic [ref=f3e472]: D
+            - generic [ref=f3e473]: E
+          - paragraph [ref=f3e474]: Heavy-duty bolt cutters engineered to slice through hardened bolts, chains, padlocks, and wire fencing with minimal effort. The compound leverage mechanism multiplies your cutting force by a factor of 30, enabling clean cuts through materials up to 10mm in diameter. Hardened alloy steel blades are precisely ground and heat-treated to maintain a sharp edge through years of repeated use on tough materials. Ergonomic rubber grips and the generous 750mm handle length provide excellent control, leverage, and reach during overhead or awkward-angle cuts. An adjustable blade tension screw lets you fine-tune the jaw alignment for optimal cutting performance. Built for demolition crews, locksmiths, fencing contractors, and maintenance professionals who need reliable cutting power day after day.
+          - generic [ref=f3e475]:
+            - button "Decrease quantity" [ref=f3e476] [cursor=pointer]
+            - generic [ref=f3e480]: Quantity
+            - spinbutton "Quantity" [ref=f3e481]: "1"
+            - button "Increase quantity" [ref=f3e482] [cursor=pointer]
+          - generic [ref=f3e486]:
+            - button "Add to cart" [active] [ref=f3e487] [cursor=pointer]
+            - button "Add to favourites" [ref=f3e491] [cursor=pointer]
+            - button "Compare" [ref=f3e495] [cursor=pointer]
+      - generic [ref=f3e500]:
+        - heading "Specifications" [level=3] [ref=f3e501]
+        - table [ref=f3e502]:
+          - rowgroup [ref=f3e503]:
+            - row [ref=f3e504]:
+              - cell "Handle Material" [ref=f3e505]
+              - cell "Rubber" [ref=f3e506]
+            - row [ref=f3e507]:
+              - cell "Length" [ref=f3e508]
+              - cell "750mm" [ref=f3e509]
+            - row [ref=f3e510]:
+              - cell "Material" [ref=f3e511]
+              - cell "Hardened Steel" [ref=f3e512]
+            - row [ref=f3e513]:
+              - cell "Max Cutting Capacity" [ref=f3e514]
+              - cell "10mm" [ref=f3e515]
+            - row [ref=f3e516]:
+              - cell "Warranty" [ref=f3e517]
+              - cell "3years" [ref=f3e518]
+            - row [ref=f3e519]:
+              - cell "Weight" [ref=f3e520]
+              - cell "2100g" [ref=f3e521]
+      - separator [ref=f3e522]
+      - generic [ref=f3e523]:
+        - heading "Related products" [level=2] [ref=f3e524]
+        - generic [ref=f3e526]:
+          - link [ref=f3e527] [cursor=pointer]:
+            - /url: /product/01M8VYM8BFZQE8TH0A81Z1N9ZS
+            - img "Combination Pliers" [ref=f3e529]
+            - generic [ref=f3e530]:
+              - heading "Combination Pliers" [level=5] [ref=f3e531]
+              - link "More information" [ref=f3e532]:
+                - /url: "#"
+          - link [ref=f3e533] [cursor=pointer]:
+            - /url: /product/01M8VYM8BPHJDYFGAWXBTM9V77
+            - img "Pliers" [ref=f3e535]
+            - generic [ref=f3e536]:
+              - heading "Pliers" [level=5] [ref=f3e537]
+              - link "More information" [ref=f3e538]:
+                - /url: "#"
+          - link [ref=f3e539] [cursor=pointer]:
+            - /url: /product/01M8VYM8BY1G1VHY7Q942YPMFT
+            - img "Long Nose Pliers" [ref=f3e541]
+            - generic [ref=f3e542]:
+              - heading "Long Nose Pliers" [level=5] [ref=f3e543]
+              - link "More information" [ref=f3e544]:
+                - /url: "#"
+          - link [ref=f3e545] [cursor=pointer]:
+            - /url: /product/01M8VYM8C3HJYSJK8FJSM91Z6S
+            - img "Slip Joint Pliers" [ref=f3e547]
+            - generic [ref=f3e548]:
+              - heading "Slip Joint Pliers" [level=5] [ref=f3e549]
+              - link "More information" [ref=f3e550]:
+                - /url: "#"
+    - contentinfo [ref=f3e165]:
+      - generic [ref=f3e167]:
+        - generic [ref=f3e168]: Learn & Explore
+        - generic [ref=f3e169]:
+          - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=f3e171] [cursor=pointer]:
+            - /url: https://onlinecourses.testsmith.io
+            - generic [ref=f3e174]:
+              - generic [ref=f3e175]: Learn Test Automation
+              - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+          - link "API Spector Open-source API testing, mocking and contract testing" [ref=f3e177] [cursor=pointer]:
+            - /url: https://api-spector.dev
+            - generic [ref=f3e180]:
+              - generic [ref=f3e181]: API Spector
+              - text: Open-source API testing, mocking and contract testing
+          - link "GitHub Source code, issues and contributions" [ref=f3e183] [cursor=pointer]:
+            - /url: https://github.com/testsmith-io/practice-software-testing
+            - generic [ref=f3e186]:
+              - generic [ref=f3e187]: GitHub
+              - text: Source code, issues and contributions
+      - generic [ref=f3e188]:
+        - generic [ref=f3e189]:
+          - text: This is a DEMO application, used for software testing training purpose. |
+          - link "Privacy Policy" [ref=f3e190] [cursor=pointer]:
+            - /url: /privacy
+          - text: "| Banner photo by"
+          - link "Barn Images" [ref=f3e191] [cursor=pointer]:
+            - /url: https://unsplash.com/@barnimages
+          - text: "on"
+          - link "Unsplash" [ref=f3e192] [cursor=pointer]:
+            - /url: https://unsplash.com/photos/t5YUoHW6zRo
+          - text: .
+        - generic [ref=f3e193]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+    - button "Open chat" [ref=f3e195] [cursor=pointer]
+    - button "Show live shop activity" [ref=f3e199] [cursor=pointer]
+  - alert "Product added to shopping cart." [ref=f3e558]

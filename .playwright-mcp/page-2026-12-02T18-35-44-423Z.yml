@@ -1,0 +1,149 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practice Software Testing - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem [ref=e34]:
+              - link "Home" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem [ref=e36]:
+              - button "Categories" [ref=e37] [cursor=pointer]
+            - menuitem [ref=e38]:
+              - link "Contact" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem [ref=e40]:
+              - link "Sign in" [ref=e41] [cursor=pointer]:
+                - /url: /auth/login
+          - button "Select language" [ref=e43] [cursor=pointer]: EN
+  - generic [ref=e451]:
+    - generic [ref=e452]:
+      - figure "Photo by Everyday basics on Unsplash." [ref=e454]:
+        - img "Pliers" [ref=e456]
+        - generic [ref=e457]:
+          - text: Photo by
+          - link "Everyday basics" [ref=e458] [cursor=pointer]:
+            - /url: https://unsplash.com/@zanardi
+          - text: "on"
+          - link "Unsplash" [ref=e459] [cursor=pointer]:
+            - /url: https://unsplash.com/photos/I8eTuMmxIfo
+          - text: .
+      - generic [ref=e460]:
+        - heading "Pliers" [level=1] [ref=e461]
+        - paragraph [ref=e462]:
+          - generic "category" [ref=e463]: Pliers
+          - generic "brand" [ref=e464]: ForgeFlex Tools
+        - generic [ref=e465]: $12.01
+        - generic "A = most environmentally friendly, E = higher environmental impact" [ref=e467]:
+          - text: "CO₂:"
+          - generic [ref=e468]: A
+          - generic [ref=e469]: B
+          - generic [ref=e470]: C
+          - generic [ref=e471]: D
+          - generic [ref=e472]: E
+        - paragraph [ref=e473]: Reliable general-purpose pliers crafted from drop-forged carbon steel for long-lasting durability in demanding working conditions. The serrated jaws provide a firm grip on a variety of materials including wire, nails, small fasteners, and irregularly shaped objects. Comfortable rubber-coated handles absorb vibration and reduce hand fatigue during extended use, while the non-slip surface ensures confident handling. The precision pivot joint maintains alignment under load, delivering smooth, controlled jaw action with every squeeze. Heat-treated steel construction resists wear and deformation even under heavy use. A must-have foundational tool for any workshop, equally suited for professional tradespeople and home repair projects.
+        - generic [ref=e474]:
+          - button "Decrease quantity" [ref=e475] [cursor=pointer]
+          - generic [ref=e479]: Quantity
+          - spinbutton "Quantity" [ref=e480]: "1"
+          - button "Increase quantity" [ref=e481] [cursor=pointer]
+        - generic [ref=e485]:
+          - button "Add to cart" [active] [ref=e486] [cursor=pointer]
+          - button "Add to favourites" [ref=e490] [cursor=pointer]
+          - button "Compare" [ref=e494] [cursor=pointer]
+    - generic [ref=e499]:
+      - heading "Specifications" [level=3] [ref=e500]
+      - table [ref=e501]:
+        - rowgroup [ref=e502]:
+          - row [ref=e503]:
+            - cell "Handle Material" [ref=e504]
+            - cell "Rubber" [ref=e505]
+          - row [ref=e506]:
+            - cell "Length" [ref=e507]
+            - cell "180mm" [ref=e508]
+          - row [ref=e509]:
+            - cell "Material" [ref=e510]
+            - cell "Carbon Steel" [ref=e511]
+          - row [ref=e512]:
+            - cell "Warranty" [ref=e513]
+            - cell "1years" [ref=e514]
+          - row [ref=e515]:
+            - cell "Weight" [ref=e516]
+            - cell "280g" [ref=e517]
+    - separator [ref=e518]
+    - generic [ref=e519]:
+      - heading "Related products" [level=2] [ref=e520]
+      - generic [ref=e522]:
+        - link [ref=e523] [cursor=pointer]:
+          - /url: /product/01M8VYM8BFZQE8TH0A81Z1N9ZS
+          - img "Combination Pliers" [ref=e525]
+          - generic [ref=e526]:
+            - heading "Combination Pliers" [level=5] [ref=e527]
+            - link "More information" [ref=e528]:
+              - /url: "#"
+        - link [ref=e529] [cursor=pointer]:
+          - /url: /product/01M8VYM8BTFGSRYGTPPZ3DZZQ8
+          - img "Bolt Cutters" [ref=e531]
+          - generic [ref=e532]:
+            - heading "Bolt Cutters" [level=5] [ref=e533]
+            - link "More information" [ref=e534]:
+              - /url: "#"
+        - link [ref=e535] [cursor=pointer]:
+          - /url: /product/01M8VYM8BY1G1VHY7Q942YPMFT
+          - img "Long Nose Pliers" [ref=e537]
+          - generic [ref=e538]:
+            - heading "Long Nose Pliers" [level=5] [ref=e539]
+            - link "More information" [ref=e540]:
+              - /url: "#"
+        - link [ref=e541] [cursor=pointer]:
+          - /url: /product/01M8VYM8C3HJYSJK8FJSM91Z6S
+          - img "Slip Joint Pliers" [ref=e543]
+          - generic [ref=e544]:
+            - heading "Slip Joint Pliers" [level=5] [ref=e545]
+            - link "More information" [ref=e546]:
+              - /url: "#"
+  - contentinfo [ref=e165]:
+    - generic [ref=e167]:
+      - generic [ref=e168]: Learn & Explore
+      - generic [ref=e169]:
+        - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=e171] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io
+          - generic [ref=e174]:
+            - generic [ref=e175]: Learn Test Automation
+            - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+        - link "API Spector Open-source API testing, mocking and contract testing" [ref=e177] [cursor=pointer]:
+          - /url: https://api-spector.dev
+          - generic [ref=e180]:
+            - generic [ref=e181]: API Spector
+            - text: Open-source API testing, mocking and contract testing
+        - link "GitHub Source code, issues and contributions" [ref=e183] [cursor=pointer]:
+          - /url: https://github.com/testsmith-io/practice-software-testing
+          - generic [ref=e186]:
+            - generic [ref=e187]: GitHub
+            - text: Source code, issues and contributions
+    - generic [ref=e188]:
+      - generic [ref=e189]:
+        - text: This is a DEMO application, used for software testing training purpose. |
+        - link "Privacy Policy" [ref=e190] [cursor=pointer]:
+          - /url: /privacy
+        - text: "| Banner photo by"
+        - link "Barn Images" [ref=e191] [cursor=pointer]:
+          - /url: https://unsplash.com/@barnimages
+        - text: "on"
+        - link "Unsplash" [ref=e192] [cursor=pointer]:
+          - /url: https://unsplash.com/photos/t5YUoHW6zRo
+        - text: .
+      - generic [ref=e193]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+  - button "Open chat" [ref=e195] [cursor=pointer]
+  - button "Show live shop activity" [ref=e199] [cursor=pointer]
